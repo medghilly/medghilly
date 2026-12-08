@@ -1,8 +1,9 @@
-<h1 align="center">Mohamed GHILLY</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:1b6ca8&height=200&section=header&text=Mohamed%20GHILLY&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Cybersecurity%20%C2%B7%20Networks%20%C2%B7%20Development&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Mohamed GHILLY">
+</p>
 
 <p align="center">
-  <b>Cybersecurity Master's student · Networks & Systems · Developer</b><br>
-  Higher Institute of Computer Science (ISI), University of Tunis El Manar
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Master%27s+student+in+cybersecurity+%40+ISI+Tunis;Intrusion+detection+%C2%B7+Log+analysis+%C2%B7+Secure+coding;Networks+%26+systems+engineering+background;Full-stack+web+%26+mobile+developer" alt="Cybersecurity Master's student, networks and systems background, full-stack developer">
 </p>
 
 <p align="center">
@@ -11,50 +12,38 @@
   <a href="https://github.com/medghilly?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
 </p>
 
-<p align="center"><i>"Building the future, one network packet and one line of code at a time."</i></p>
-
----
-
 ## 👋 About me
 
 I'm a first-year **Master's student in Security of Computer Systems and Infrastructures (SSII)** at the **Higher Institute of Computer Science (ISI), University of Tunis El Manar**. I hold a **Bachelor's degree in Network Engineering and Telecommunications** from **ISCAE (Mauritania)**.
 
-My networking background shapes how I approach security: understand how data flows, find where systems can fail, and build tools that detect it. I focus on **defensive security** (log analysis, intrusion detection and secure coding) and I keep building web and mobile applications.
+My networking background shapes how I approach security: understand how data flows, find where systems can fail, and build tools that detect it. I focus on **defensive security** and I keep building web and mobile applications.
 
-- 🔐 **Focus:** intrusion detection, log analysis, network security
-- 🌐 **Background:** network administration and monitoring, systems programming
-- 💻 **Also:** full-stack web and mobile development
-- 🌱 **Learning:** Kubernetes, AWS, penetration testing
+```python
+class MohamedGhilly:
+    education  = {"now":    "Master SSII · ISI, University of Tunis El Manar",
+                  "before": "Bachelor in Network Engineering & Telecommunications · ISCAE"}
+    focus      = ["intrusion detection", "log analysis", "network security"]
+    background = ["network administration & monitoring", "systems programming"]
+    also       = ["full-stack web development", "mobile development"]
+    learning   = ["Kubernetes", "AWS", "penetration testing"]
+```
 
 ## 🛠️ Tech stack
 
-**Security & networks**<br>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-<img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS">
-<img src="https://img.shields.io/badge/TCP%2FIP-555555?style=flat-square" alt="TCP/IP">
-<img src="https://img.shields.io/badge/DNS%20%26%20DHCP-555555?style=flat-square" alt="DNS & DHCP">
-<img src="https://img.shields.io/badge/VPN-555555?style=flat-square" alt="VPN">
-<img src="https://img.shields.io/badge/Bandit%20(SAST)-555555?style=flat-square" alt="Bandit">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,py,js,ts,php,java,cs,dart,react,nodejs,mysql,docker,git&perline=7" alt="Linux, Bash, Python, JavaScript, TypeScript, PHP, Java, C#, Dart, React, Node.js, MySQL, Docker, Git">
+</p>
 
-**Languages & frameworks**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-
-**Data, testing & tools**<br>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS">
+  <img src="https://img.shields.io/badge/TCP%2FIP-555555?style=flat-square" alt="TCP/IP">
+  <img src="https://img.shields.io/badge/DNS%20%26%20DHCP-555555?style=flat-square" alt="DNS & DHCP">
+  <img src="https://img.shields.io/badge/VPN-555555?style=flat-square" alt="VPN">
+  <img src="https://img.shields.io/badge/Bandit%20(SAST)-555555?style=flat-square" alt="Bandit">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
+</p>
 
 ## 🚀 Featured projects
 
@@ -69,17 +58,20 @@ A Python tool for a SOC team: it parses SSH authentication logs, detects intrusi
 
 `Python` · `pandas` · `matplotlib` · `pytest` · `bandit`
 
-### 📚 [University Library System](https://github.com/medghilly/bibliotheque)
-
-A PHP web application to run a university library: books, users, loans and teaching documents.
-
-`PHP` · `MySQL`
-
-### 🚗 [Krilywete](https://github.com/medghilly/krilywete)
-
-An online car reservation platform.
-
-`PHP` · `Laravel`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📚 <a href="https://github.com/medghilly/bibliotheque">University Library System</a></h4>
+      A PHP web application to run a university library: books, users, loans and teaching documents.
+      <br><br><code>PHP</code> · <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚗 <a href="https://github.com/medghilly/krilywete">Krilywete</a></h4>
+      An online car reservation platform.
+      <br><br><code>PHP</code> · <code>Laravel</code>
+    </td>
+  </tr>
+</table>
 
 ## 🌱 What's next
 
@@ -93,12 +85,24 @@ Upcoming project: a cloud infrastructure on AWS with container orchestration.
 
 ## 📊 GitHub activity
 
-[![committers.top badge](https://user-badge.committers.top/mauritania/medghilly.svg)](https://user-badge.committers.top/mauritania/medghilly)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=medghilly&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+</p>
 
-[View my contributions →](https://github.com/medghilly?tab=contributions)
+<p align="center">
+  <a href="https://user-badge.committers.top/mauritania/medghilly"><img src="https://user-badge.committers.top/mauritania/medghilly.svg" alt="committers.top badge"></a>
+  <br>
+  <a href="https://github.com/medghilly?tab=contributions">View my contributions →</a>
+</p>
 
 ## 📬 Let's connect
 
 I'm open to new opportunities, collaborations and freelance projects in cybersecurity, networking and web development.
 
 📧 [mohamed.ghelli.elbou@gmail.com](mailto:mohamed.ghelli.elbou@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/muhamed-ghilly)
+
+<p align="center"><i>"Building the future, one network packet and one line of code at a time."</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b6ca8,100:0d1b2a&height=110&section=footer" width="100%" alt="">
+</p>
