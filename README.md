@@ -90,6 +90,14 @@ Upcoming project: a cloud infrastructure on AWS with container orchestration.
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/medghilly/medghilly/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/medghilly/medghilly/output/github-snake.svg">
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/medghilly/medghilly/output/github-snake.svg">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://user-badge.committers.top/mauritania/medghilly"><img src="https://user-badge.committers.top/mauritania/medghilly.svg" alt="committers.top badge"></a>
   <br>
   <a href="https://github.com/medghilly?tab=contributions">View my contributions →</a>
